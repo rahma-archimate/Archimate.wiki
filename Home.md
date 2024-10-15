@@ -37,16 +37,5 @@ Relations de dépendance : ces relations indiquent les dépendances entre le
 Relations dynamiques : elles décrivent le comportement ou la séquence d’une entité. Elles englobent le flux (échange d’informations ou de valeurs), le déclenchement (relations de temporalité ou de causalité) et l’association (relation générique sans contraintes).
 En exploitant ces relations étendues, ArchiMate offre aux architectes un langage détaillé et expressif pour représenter les complexités de l’architecture, facilitant ainsi l’analyse, la prise de décision et la communication entre les parties prenantes.
 
-Exemple Email :
-
-_Je souhaite discuter avec vous d'une proposition d'ajustement concernant le scope des tests de relevé initialement prévus. Après avoir échangé avec les Tech Leads, nous pensons qu'il serait plus pertinent de recentrer les tests uniquement sur les composants liés au projet Résilience._
-
-_Les deux autres composants, qui ne font pas partie de ce projet, seront intégrés dans le plan de relevé prévu pour novembre. Cette approche nous permettrait de mieux gérer les ressources et de réduire les risques associés._
-
-_En particulier, nous avons identifié un risque concernant la validation de la configuration de la PISE, qui, à ce stade, ne respecte pas entièrement les exigences. Cela nécessiterait un test et une validation spécifiques._
-
-_Afin de mener à bien cette démarche, je propose de repousser la date des tests . Cela nous donnerait le temps nécessaire pour soumettre les demandes de changement en début de semaine prochaine._
-
-_Je serais ravi d'avoir votre avis sur cette proposition et de discuter de la meilleure façon d'avancer. L'équipe étant actuellement très occupée avec la préparation de la mise en production, ce réajustement pourrait s'avérer bénéfique._
 
 
