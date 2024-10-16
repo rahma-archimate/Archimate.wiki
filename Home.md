@@ -37,36 +37,3 @@ Relations de dépendance : ces relations indiquent les dépendances entre le
 Relations dynamiques : elles décrivent le comportement ou la séquence d’une entité. Elles englobent le flux (échange d’informations ou de valeurs), le déclenchement (relations de temporalité ou de causalité) et l’association (relation générique sans contraintes).
 En exploitant ces relations étendues, ArchiMate offre aux architectes un langage détaillé et expressif pour représenter les complexités de l’architecture, facilitant ainsi l’analyse, la prise de décision et la communication entre les parties prenantes.
 
-Exigences de Déploiement et Plan de Migration
-Le projet Bank Test nécessite que l'ancienne version du système de Transfert de Fonds pour les Dépôts et Retraits Directs (TFDRD) et la nouvelle version coexistent en production. Une migration progressive des clients de l'ancienne version vers la nouvelle version est planifiée afin de minimiser les risques et assurer une transition en douceur. Les exigences spécifiques sont les suivantes :
-
-Coexistence des Versions:
-
-L'ancienne version et la nouvelle version du système TFDRD seront déployées simultanément en production.
-Les deux versions doivent fonctionner de manière indépendante mais synchronisée pour garantir la continuité des opérations.
-Migration Progressive:
-
-Une migration progressive des clients de l'ancienne version vers la nouvelle version sera planifiée et exécutée par phases.
-Les clients seront migrés par groupes, avec des tests et des validations effectués à chaque étape pour identifier et corriger tout problème avant de passer à la phase suivante.
-Synchronisation des Données:
-
-Pendant la période de coexistence, les données doivent être synchronisées en temps réel entre les deux versions pour assurer la cohérence et l'intégrité des transactions.
-Des processus robustes de sauvegarde et de récupération des données doivent être établis pour minimiser la perte de données en cas de problème.
-Support et Formation:
-
-Un support adéquat doit être fourni aux clients pendant la migration pour répondre à leurs questions et résoudre leurs problèmes.
-Des formations et des ressources pédagogiques seront mises à disposition des clients pour les aider à s'adapter à la nouvelle version.
-Surveillance et Gestion des Performances:
-
-Les deux versions du système seront surveillées de manière continue pour garantir des performances optimales et identifier rapidement tout problème potentiel.
-Les outils de gestion et de surveillance doivent fournir une vue unifiée des performances et de la santé des deux versions.
-Plan de Contingence:
-
-Un plan de contingence doit être en place pour permettre un retour rapide à l'ancienne version en cas de problème critique avec la nouvelle version.
-Des tests de basculement doivent être effectués régulièrement pour s'assurer que le plan de contingence peut être exécuté efficacement.
-Évaluation Continue:
-
-La migration sera évaluée de manière continue pour s'assurer qu'elle se déroule comme prévu et pour apporter les ajustements nécessaires.
-Des rapports réguliers sur l'état de la migration seront fournis aux parties prenantes pour les tenir informées des progrès et des éventuels défis.
-Cette approche garantit une transition en douceur et contrôlée des clients de l'ancienne version vers la nouvelle version, tout en maintenant la stabilité et la continuité des opérations.
-
